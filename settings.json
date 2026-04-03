@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "MyFreundeTime.aternos.me",
-    "port": 64159,
+    "ip": "SCHOOLMC1.aternos.me",
+    "port": 35010,
     "version": "",
     "try-creative": false
   },
